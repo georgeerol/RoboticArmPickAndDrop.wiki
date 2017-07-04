@@ -26,7 +26,7 @@ by 180 degrees and then the y-axis by  -90 degrees.
 ![Joint Reference Frame Origins](https://github.com/fouliex/RoboticArmPickAndDrop/blob/master/misc_images/RotateTheGripper180Degrees.JPG)
 
 ### Rotate the gripper reference frame about the z axis by -90 degrees
-![Joint Reference Frame Origins]( ./misc_images/RotateTheGripperNegative90Degrees.JPG)
+![Joint Reference Frame Origins](https://github.com/fouliex/RoboticArmPickAndDrop/blob/master/misc_images/RotateTheGripperNegative90Degrees.JPG)
 
 ## DH Parameters base on the URDF file
 
@@ -38,7 +38,7 @@ by 180 degrees and then the y-axis by  -90 degrees.
 ###### Link Length(a)
 `a` represents the link length
 
-![Joint Reference Frame Origins(https://github.com/fouliex/RoboticArmPickAndDrop/blob/master/misc_images/misc_images/LinkLength.JPG)
+![Joint Reference Frame Origins](https://github.com/fouliex/RoboticArmPickAndDrop/blob/master/misc_images/misc_images/LinkLength.JPG)
 
 ##### Link offsets(d)
 `d` represents the link Offset
