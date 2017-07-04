@@ -10,7 +10,7 @@ Meaning to get from joint 2, we have to 'translate' .35 meters in the 'X' direct
 Each row of the DH parameter table represents the homogeneous transform between frame {i-1} and frame {i}.Therefore we should incrementally check that the position of our frame origins is consistent with the cumulative displacements defined in the URDF file.
 
 ##### Relative location of joint {i-1} to joint {i}
-![Joint Reference Frame Origins]( ./misc_images/RelativeLocationOfJoints.JPG)
+![Joint Reference Frame Origins](https://github.com/fouliex/RoboticArmPickAndDrop/blob/master/misc_images/RelativeLocationOfJoints.JPG)
 
 Since the Robot arm has 6 revolute joints, only the &theta; terms are time variable. The only complicated one is joint2.
  &theta; i is the angle between xi-1 and xi measured about the zi axis in a right hand sense. The Robot arm is shown where all the joint angles are assumed to be 0.Therefore, x1 is not parallel to x2 when &theta;2 equals 0.There's a constant
